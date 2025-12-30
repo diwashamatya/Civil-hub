@@ -10,7 +10,7 @@ const Location = () => {
           <div className="map-container">
             <iframe
               title="Our Location"
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.9663095343008!2d-74.00425872426607!3d40.74076987932881!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259bf5c8eef01%3A0x7b0d4d62b7f33dd5!2s123%20Main%20St%2C%20New%20York%2C%20NY%2010001%2C%20USA!5e0!3m2!1sen!2s!4v1681234567890!5m2!1sen!2s"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1022.436042551513!2d83.47017449264555!3d27.6534194082722!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399685619835a1bf%3A0xe031b4183b84937a!2sCivil%20Hub%20Pvt.%20Ltd.!5e1!3m2!1sen!2snp!4v1767109289841!5m2!1sen!2snp"
               width="100%"
               height="450"
               style={{ border: 0 }}
@@ -18,7 +18,7 @@ const Location = () => {
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
             ></iframe>
-          </div>
+                     </div>
 
           <div className="location-details">
             <h2>Visit Us</h2>

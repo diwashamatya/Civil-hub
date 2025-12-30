@@ -2,45 +2,78 @@ import React from "react";
 import { Link } from "react-router-dom";
 import "../styles/Home.css";
 
+const services = [
+  "Construction",
+  "Architectural & Structural Design",
+  "Property Valuation & Estimation",
+  "Waterproofing & Termite Treatment",
+  "Surveying & Soil Investigation",
+  "Detailed Project Report (DPR)",
+  "3D Visualization",
+  "Interior & Renovation Works",
+  "Real Estate & Consultancy",
+  "Training & Civil Engineering Classes",
+];
+
 const Home = () => {
   return (
     <div className="home">
+      {/* HERO SECTION */}
       <section className="hero">
-        <div className="hero-content">
-          <h1>Welcome to Our Website</h1>
-          <p>We provide the best services for your needs</p>
-          <Link to="/about" className="cta-button">
-            Learn More
-          </Link>
-        </div>
-      </section>
-
-      <section className="features">
-        <div className="container">
-          <h2>Our Services</h2>
-          <div className="features-grid">
-            <div className="feature-card">
-              <h3>Service 1</h3>
-              <p>Description of service 1 and what it offers to customers.</p>
-            </div>
-            <div className="feature-card">
-              <h3>Service 2</h3>
-              <p>Description of service 2 and what it offers to customers.</p>
-            </div>
-            <div className="feature-card">
-              <h3>Service 3</h3>
-              <p>Description of service 3 and what it offers to customers.</p>
+        <div className="hero-overlay">
+          <div className="hero-content">
+            <h1>Civil Hub Pvt. Ltd.</h1>
+            <p>
+              A complete civil engineering solution hub delivering quality,
+              innovation, and reliability across Nepal.
+            </p>
+            <div className="hero-buttons">
+            
+              <Link to="/contact" className="btn-outline">
+                Contact Us
+              </Link>
             </div>
           </div>
         </div>
       </section>
 
-      <section className="cta-section">
+      {/* SHORT INTRO */}
+      <section className="intro">
         <div className="container">
-          <h2>Ready to get started?</h2>
-          <p>Contact us today to learn more about our services</p>
-          <Link to="/contact" className="cta-button">
-            Contact Us
+          <h2>Engineering Excellence Under One Roof</h2>
+          <p>
+            Based in Tilottama-01, Rupandehi, Civil Hub Pvt. Ltd. delivers
+            integrated civil engineering services — from planning and design to
+            construction, testing, valuation, and consultancy — ensuring smooth
+            execution and dependable results.
+          </p>
+        </div>
+      </section>
+
+      {/* SERVICES */}
+      <section className="services">
+        <div className="container">
+          <h2>Our Core Services</h2>
+          <div className="services-grid">
+            {services.map((service, index) => (
+              <div className="service-card" key={index}>
+                <h3>{service}</h3>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* CTA */}
+      <section className="cta">
+        <div className="container">
+          <h2>Let’s Build Something Strong Together</h2>
+          <p>
+            Partner with Civil Hub Pvt. Ltd. for reliable, professional, and
+            high-quality civil engineering solutions.
+          </p>
+          <Link to="/contact" className="btn-primary">
+            Get Started
           </Link>
         </div>
       </section>
